@@ -1,0 +1,25 @@
+{
+    "welcomeFile": "ui/index.html",
+    "authenticationMethod": "route",
+    "routes": [
+                
+            {
+                "source": "^/java",
+                "target": "/java",
+                "destination": "javaapp",
+                "authenticationType": "xsuaa"
+            },
+            {
+                "source": "^/node",
+                "target": "/node",
+                "destination": "nodeapp",
+                "authenticationType": "xsuaa"
+            },
+            {
+                "source": "^/ui/(.*)$",
+                "target": "$1",
+                "localDir": "webapp",
+                "authenticationType": "xsuaa"
+            }
+        ]
+    }

@@ -1,0 +1,35 @@
+{
+  "name": "nodemsbasic",
+  "version": "1.0.0",
+  "description": "My first Node Microservice",
+  "keywords": [
+    "Virendrabtp",
+    "SAPBTP",
+    "SAPBTPMicroservice",
+    "FirstNodeMricroService"
+  ],
+  "homepage": "https://github.com/sonyvirendra/sonyvirendra#readme",
+  "bugs": {
+    "url": "https://github.com/sonyvirendra/sonyvirendra/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonyvirendra/sonyvirendra.git"
+  },
+  "license": "ISC",
+  "author": "Virendra",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon --watch . --ext js,json,html,xml,txt,css,properties,yaml,yml server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "experss": "^0.0.1-security",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

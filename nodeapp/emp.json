@@ -1,0 +1,24 @@
+{
+    "empstr": {
+        "empid": 1001,
+        "empname": "Virendra",
+        "empsalary": 100000
+    },
+    "empTable": [
+        {
+            "empid": 1051,
+            "empname": "Virendra",
+            "empsalary": 100000
+        },
+        {
+            "empid": 1002,
+            "empname": "Suresh",
+            "empsalary": 90000
+        },
+        {
+            "empid": 1003,
+            "empname": "Ramesh",
+            "empsalary": 80001
+        }
+    ]
+} 

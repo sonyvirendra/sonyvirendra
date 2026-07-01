@@ -1,0 +1,41 @@
+applications:
+  - name: nodeapp
+    path: ./nodeapp/
+    memory: 512M
+    routes:
+      - route: nodeapp-approuterbasic.cfapps.us10-001.hana.ondemand.com
+    services:
+      - myxsuaa
+
+  - name: javaapp
+    path: ./javaapp/target/javaapp-0.0.1-SNAPSHOT.jar
+    memory: 1024M
+    routes:
+      - route: javaapp-approuterbasic.cfapps.us10-001.hana.ondemand.com
+    services:
+      - myxsuaa
+    env:
+      JBP_CONFIG_OPEN_JDK_JRE: '{ jre: { version: 21.+ } }'
+
+  - name: approuter
+    path: ./approuter/
+    memory: 512M
+    routes:
+      - route: approuter-approuterbasic.cfapps.us10-001.hana.ondemand.com
+    services:
+      - myxsuaa
+    env:
+      TENANT_HOST_PATTERN: "approuter-approuterbasic-(.*).cfapps.us10-001.hana.ondemand.com"
+      destinations: |
+        [
+          {
+            "name":"javaapp",
+            "url":"https://javaapp-approuterbasic.cfapps.us10-001.hana.ondemand.com",
+            "forwardAuthToken":true
+          },
+          {
+            "name":"nodeapp",
+            "url":"https://nodeapp-approuterbasic.cfapps.us10-001.hana.ondemand.com",
+            "forwardAuthToken":true
+          }
+        ]

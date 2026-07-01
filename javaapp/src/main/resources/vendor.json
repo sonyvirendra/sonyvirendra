@@ -1,0 +1,19 @@
+{
+    "vendors": [
+        {
+            "name": "Vendor A",
+            "id": "vendor_a",
+            "description": "This is Vendor A's description."
+        },
+        {
+            "name": "Vendor B",
+            "id": "vendor_b",
+            "description": "This is Vendor B's description."
+        },
+            {
+            "name": "Vendor C",
+            "id": "vendor_c",
+            "description": "This is Vendor C's description."
+        }
+    ]
+}

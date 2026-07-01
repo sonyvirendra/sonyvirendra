@@ -1,0 +1,16 @@
+{
+  "name": "approuter",
+  "version": "1.0.0",
+  "description": "Approuter microservice for nodeapp and javaapp",
+  "license": "ISC",
+  "author": "Virendra",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node node_modules/@sap/approuter/approuter.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@sap/approuter": "^22.0.3"
+  }
+}
